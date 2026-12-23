@@ -1,0 +1,15 @@
+.git
+.vercel
+node_modules
+backend/node_modules
+admin-web/node_modules
+admin-web/dist
+frontend
+agent-app
+.env
+.env.*
+backend/.env
+backend/.env.*
+*.sqlite
+database.sqlite
+uploads

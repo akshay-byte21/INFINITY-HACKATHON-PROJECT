@@ -1,0 +1,39 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "npm --prefix backend install && npm --prefix admin-web install",
+  "buildCommand": "npm --prefix admin-web run build",
+  "outputDirectory": "admin-web/dist",
+  "functions": {
+    "api/index.js": {
+      "maxDuration": 60,
+      "includeFiles": "backend/**"
+    }
+  },
+  "rewrites": [
+    { "source": "/ping", "destination": "/api/index.js" },
+    { "source": "/check-phone", "destination": "/api/index.js" },
+    { "source": "/send-email-otp", "destination": "/api/index.js" },
+    { "source": "/verify-email-otp", "destination": "/api/index.js" },
+    { "source": "/register", "destination": "/api/index.js" },
+    { "source": "/login", "destination": "/api/index.js" },
+    { "source": "/get-security-question", "destination": "/api/index.js" },
+    { "source": "/verify-security-answer", "destination": "/api/index.js" },
+    { "source": "/reset-password", "destination": "/api/index.js" },
+    { "source": "/change-password", "destination": "/api/index.js" },
+    { "source": "/analyze-image", "destination": "/api/index.js" },
+    { "source": "/user", "destination": "/api/index.js" },
+    { "source": "/user/:path*", "destination": "/api/index.js" },
+    { "source": "/reports", "destination": "/api/index.js" },
+    { "source": "/reports/:path*", "destination": "/api/index.js" },
+    { "source": "/notifications", "destination": "/api/index.js" },
+    { "source": "/notifications/:path*", "destination": "/api/index.js" },
+    { "source": "/agent-login", "destination": "/api/index.js" },
+    { "source": "/agent/:path*", "destination": "/api/index.js" },
+    { "source": "/admin/login", "destination": "/api/index.js" },
+    { "source": "/admin/users", "destination": "/api/index.js" },
+    { "source": "/admin/districts", "destination": "/api/index.js" },
+    { "source": "/admin/staff", "destination": "/api/index.js" },
+    { "source": "/admin/reports", "destination": "/api/index.js" },
+    { "source": "/admin/reports/:path*", "destination": "/api/index.js" }
+  ]
+}

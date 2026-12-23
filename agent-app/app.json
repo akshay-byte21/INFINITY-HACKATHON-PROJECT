@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "agent-app",
+    "slug": "agent-app-v2",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "androidStatusBar": {
+      "backgroundColor": "#FFFFFF",
+      "barStyle": "dark-content",
+      "translucent": false
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.akshay_ganesh.agentapp2",
+      "adaptiveIcon": {
+        "backgroundColor": "#FFFFFF",
+        "foregroundImage": "./assets/adaptive-icon.png"
+      },
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.CAMERA",
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.VIBRATE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "owner": "akshayganeshgantakuras-team",
+    "plugins": [
+      "expo-notifications",
+      "expo-sqlite",
+      "./plugins/withDisableBackup"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "172054e0-468b-41fe-a3b9-be5a7efbeaca"
+      }
+    }
+  }
+}
